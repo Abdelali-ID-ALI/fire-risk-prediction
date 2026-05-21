@@ -1,0 +1,18 @@
+# API Keys — NEVER commit credentials
+.env
+secrets.py
+*_key.txt
+
+# Model outputs (large files)
+outputs/
+*.pt
+*.pkl
+*.png
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Colab
+.colab/
